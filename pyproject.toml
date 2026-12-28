@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amr-genotype-summary"
+version = "0.1.0"
+description = "Per-isolate and per-group summaries of antimicrobial resistance gene hits"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "Adamu Galadima Dagona" }]
+
+[tool.setuptools]
+packages = ["amr_genotype_summary"]

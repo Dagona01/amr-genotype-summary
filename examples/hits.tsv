@@ -1,0 +1,9 @@
+sample	gene	class	identity	coverage
+ISO001	mecA	beta-lactam	100	100
+ISO001	ermC	macrolide	99.5	100
+ISO001	aac(6')-aph(2'')	aminoglycoside	98.7	100
+ISO002	blaZ	beta-lactam	99.1	100
+ISO003	mecA	beta-lactam	100	100
+ISO003	tet(K)	tetracycline	97.2	100
+ISO003	dfrG	trimethoprim	98.9	100
+ISO004	blaZ	beta-lactam	100	100
