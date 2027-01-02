@@ -1,4 +1,5 @@
 # amr-genotype-summary
+[![tests](https://github.com/Dagona01/amr-genotype-summary/actions/workflows/tests.yml/badge.svg)](https://github.com/Dagona01/amr-genotype-summary/actions/workflows/tests.yml)
 
 Turn a table of antimicrobial resistance (AMR) gene hits into per-isolate and per-group summaries that are ready for a methods section: a gene presence matrix, resistance-class counts, a genotypic multidrug-resistance (MDR) proxy, *mecA* presence, and prevalence with Wilson 95% confidence intervals, overall and by group (for example clinical severity).
 
